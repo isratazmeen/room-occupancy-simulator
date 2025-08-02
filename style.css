@@ -1,0 +1,165 @@
+/* ==================== RESET AND BASE STYLES ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  padding: 40px;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+body.dark {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+}
+
+/* ==================== HEADER ==================== */
+h1 {
+  margin-bottom: 20px;
+}
+
+/* ==================== LOGIN SCREEN ==================== */
+#loginScreen {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #f2f2f2;
+  border-radius: 8px;
+  text-align: center;
+}
+
+#loginScreen input {
+  padding: 8px;
+  width: 200px;
+  margin-right: 10px;
+}
+
+#loginScreen button {
+  padding: 8px 16px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ==================== MAIN INTERFACE ==================== */
+#mainInterface {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ==================== COUNTER AND ALERT ==================== */
+#counter {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+#alert {
+  margin-top: 10px;
+  font-weight: bold;
+  color: red;
+}
+
+/* ==================== BUTTONS ==================== */
+.buttons button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.buttons button:hover {
+  background-color: #0056b3;
+}
+
+body.dark button {
+  background-color: #343a40;
+  color: #fff;
+}
+
+/* ==================== PROGRESS BAR ==================== */
+.progress-container {
+  width: 80%;
+  height: 20px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(to right, #007bff, #00d4ff);
+  transition: width 0.5s ease-in-out;
+}
+
+/* ==================== TEMPERATURE DISPLAY ==================== */
+#tempDisplay {
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 6px 12px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  display: inline-block;
+  margin: 10px 0;
+  color: #007ACC;
+}
+
+/* ==================== LOG DISPLAY ==================== */
+#logDisplay {
+  margin-top: 20px;
+  text-align: left;
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body.dark #logDisplay {
+  background: #2c2c2c;
+  box-shadow: 0 0 5px rgba(255,255,255,0.1);
+}
+
+/* ==================== EVENT LOG ==================== */
+#event-log {
+  background: #f5f5f5;
+  border: 1px solid #ccc;
+  padding: 10px;
+  max-height: 300px;
+  overflow-y: auto;
+  font-family: Arial, sans-serif;
+}
+
+#log-entries li {
+  margin-bottom: 6px;
+  padding: 5px 0;
+  border-bottom: 1px dashed #ccc;
+  font-size: 0.95rem;
+}
+@keyframes softPulse {
+  0% { box-shadow: 0 0 0px rgba(0, 174, 255, 0.6); }
+  50% { box-shadow: 0 0 8px rgba(0, 174, 255, 0.8); }
+  100% { box-shadow: 0 0 0px rgba(0, 174, 255, 0.6); }
+}
+.pulsing-element {
+  animation: softPulse 2s ease-in-out infinite;
+}

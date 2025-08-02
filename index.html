@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Room Occupancy Simulator</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Smart Room Occupancy Simulator</h1>
+  <div id="loginScreen">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Enter role (admin or guest)">
+  <button onclick="login()">Login</button>
+  <button onclick="logout()">Logout</button>
+
+</div>
+<div id="mainApp" style="display:none;">
+  <!-- Your existing content goes here: counter, buttons, chart, etc. -->
+</div>
+
+  <div id="counter">
+  Current Count: <span id="count">0</span> / <span id="max">10</span>
+  (<span id="percentage">0%</span> full)
+</div>
+<p>Temperature: <span id="tempDisplay">22.0 °C</span></p>
+<canvas id="occupancyChart" width="400" height="200"></canvas>
+
+  <div class="progress-container">
+    <div id="progress-bar"></div>
+  </div>
+   <button class="buttons pulsing-element">Options
+    
+   </button>
+  <div class="buttons">
+    <button onclick="toggleTheme()">Toggle Theme</button>
+    <button onclick="enterRoom()">Enter</button>
+    <button onclick="exitRoom()">Exit</button>
+    <button onclick="resetRoom()">Reset</button>
+    <button onclick="clearLogs()">Clear All Logs</button>
+    <button onclick="showTodayLogs()">Show Today’s Logs</button>
+    <button onclick="exportLogs()">Export Logs</button>
+   
+  </div>
+
+  <div id="alert"></div>
+  <div id="logDisplay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
